@@ -1,0 +1,164 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" version="29.1.0">
+  <diagram name="Page-1" id="msP0RxHnmXw-65fagT5I">
+    <mxGraphModel dx="1503" dy="825" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-1" parent="1" style="whiteSpace=wrap;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="4. Core Pillars &amp; Passenger Satisfaction Outcome" vertex="1">
+          <mxGeometry height="313" width="1260" x="404" y="938" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-2" parent="1" style="whiteSpace=wrap;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="3. Ethereum Smart Contract Layer (UrbanMoveTaxi.sol)" vertex="1">
+          <mxGeometry height="432" width="1073" x="529" y="408" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-3" parent="1" style="whiteSpace=wrap;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="2. Off-Chain Storage &amp; Irish Regulatory Layer" vertex="1">
+          <mxGeometry height="571" width="489" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-4" parent="1" style="whiteSpace=wrap;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="1. User &amp; Application Layer" vertex="1">
+          <mxGeometry height="152" width="618" x="762" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-5" parent="1" style="whiteSpace=wrap;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="Passenger Mobile App&#xa;(Book Ride &amp;amp; Encrypt PII/GPS)" vertex="1">
+          <mxGeometry height="102" width="260" x="797" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-6" parent="1" style="whiteSpace=wrap;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="Driver Mobile App&#xa;(Accept &amp;amp; Start Journey)" vertex="1">
+          <mxGeometry height="78" width="238" x="1107" y="219" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-7" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="GDPR Off-Chain Vault&#xa;Encrypted PII &amp;amp; GPS Logs&#xa;(Art. 17 Right to Erasure)" vertex="1">
+          <mxGeometry height="133" width="196" x="55" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-8" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="NTA SPSV Verification&#xa;(Irish Taxi Regulations)" vertex="1">
+          <mxGeometry height="63" width="233" x="161" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-9" parent="1" style="whiteSpace=wrap;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="Access Control &amp;amp; State Machine&#xa;(Created → Accepted → InProgress → Completed)" vertex="1">
+          <mxGeometry height="126" width="260" x="1096" y="436" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-10" parent="1" style="whiteSpace=wrap;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="Automated Fare Escrow &amp;amp; Event Ledger&#xa;(SHA-256 Hashes &amp;amp; ETH Escrow)" vertex="1">
+          <mxGeometry height="126" width="260" x="904" y="689" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-11" parent="1" style="whiteSpace=wrap;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="Passenger Privacy&#xa;(Pseudo-Anonymous Wallets)" vertex="1">
+          <mxGeometry height="102" width="260" x="439" y="975" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-12" parent="1" style="whiteSpace=wrap;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="Data Security&#xa;(Cryptographic Hashes &amp;amp; Audit Trail)" vertex="1">
+          <mxGeometry height="102" width="260" x="749" y="975" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-13" parent="1" style="whiteSpace=wrap;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="Journey &amp;amp; Payment Integrity&#xa;(Trustless Escrow &amp;amp; Instant Payout)" vertex="1">
+          <mxGeometry height="105" width="260" x="1057" y="975" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-14" parent="1" style="whiteSpace=wrap;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="Legal &amp;amp; Regulatory Compliance&#xa;(GDPR, Irish DPA 2018 &amp;amp; NTA)" vertex="1">
+          <mxGeometry height="105" width="260" x="1369" y="975" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-15" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;labelBackgroundColor=none;fillColor=#cdeb8b;strokeColor=#36393d;" value="OUTCOME: High Passenger Trust, Transparency &amp; Satisfaction" vertex="1">
+          <mxGeometry height="87" width="237" x="915.5" y="1139" as="geometry" />
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-16" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-5" style="curved=1;startArrow=none;endArrow=block;exitX=0.34;exitY=1;entryX=0.5;entryY=0;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;" target="ji4PlbNpE-jIEBCqdpCQ-7" value="TLS Encrypted PII &amp; GPS">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="865" y="334" />
+              <mxPoint x="153" y="371" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-17" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-7" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0;entryY=0.2;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;" target="ji4PlbNpE-jIEBCqdpCQ-10" value="SHA-256 Location Hash Only">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="153" y="591" />
+              <mxPoint x="649" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-18" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-5" style="curved=1;startArrow=none;endArrow=block;exitX=0.54;exitY=1;entryX=0.31;entryY=0;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;" target="ji4PlbNpE-jIEBCqdpCQ-10" value="Lock Exact Fare (ETH Escrow)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="944" y="334" />
+              <mxPoint x="944" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-19" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-8" style="curved=1;startArrow=none;endArrow=block;exitX=0.69;exitY=1;entryX=0;entryY=0.36;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;" target="ji4PlbNpE-jIEBCqdpCQ-6" value="Verified SPSV License Hash">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="375" y="145" />
+              <mxPoint x="375" y="182" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-20" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-8" style="curved=1;startArrow=none;endArrow=block;exitX=0.46;exitY=1;entryX=0;entryY=0.41;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;" target="ji4PlbNpE-jIEBCqdpCQ-9" value="Authorized Driver Registry">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="145" />
+              <mxPoint x="260" y="408" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-21" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-6" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;" target="ji4PlbNpE-jIEBCqdpCQ-9" value="acceptRide() &amp; startRide()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-22" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-9" style="curved=1;startArrow=block;endArrow=block;exitX=0.5;exitY=1;entryX=0.92;entryY=0;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;" target="ji4PlbNpE-jIEBCqdpCQ-10" value="Enforce State Transitions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1226" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-23" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-10" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.69;entryX=0.5;entryY=0;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;" target="ji4PlbNpE-jIEBCqdpCQ-11" value="completeRide() → Instant Payout">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="569" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-24" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-10" style="curved=1;startArrow=none;endArrow=block;exitX=0.07;exitY=1;entryX=0.5;entryY=0;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;" target="ji4PlbNpE-jIEBCqdpCQ-12" value="Immutable Event Logs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="879" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-25" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-10" style="curved=1;startArrow=none;endArrow=block;exitX=0.93;exitY=1;entryX=0.5;entryY=0;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;" target="ji4PlbNpE-jIEBCqdpCQ-13" value="Zero Fee Disputes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1189" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-26" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-10" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.69;entryX=0.5;entryY=0;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;" target="ji4PlbNpE-jIEBCqdpCQ-14" value="Compliant Hybrid Storage">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1499" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-27" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-11" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0;entryY=0.5;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;entryDx=0;entryDy=0;" target="ji4PlbNpE-jIEBCqdpCQ-15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="569" y="1114" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-28" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-12" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.19;entryY=0;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;" target="ji4PlbNpE-jIEBCqdpCQ-15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="879" y="1114" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-29" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-13" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.937;entryY=0.114;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;entryDx=0;entryDy=0;entryPerimeter=0;" target="ji4PlbNpE-jIEBCqdpCQ-15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1189" y="1114" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ji4PlbNpE-jIEBCqdpCQ-30" edge="1" parent="1" source="ji4PlbNpE-jIEBCqdpCQ-14" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;rounded=0;labelBackgroundColor=none;strokeColor=#36393d;fontColor=default;fillColor=#cdeb8b;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ji4PlbNpE-jIEBCqdpCQ-15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1499" y="1114" />
+            </Array>
+            <mxPoint x="1153" y="1166" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
